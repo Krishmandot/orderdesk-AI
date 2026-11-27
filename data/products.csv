@@ -1,0 +1,31 @@
+product_id,name,aliases,unit,price_inr,stock_qty
+P001,Ultratech Cement (50kg),"ultratech,ultratech cement,uc",bag,380,500
+P002,Ambuja Cement (50kg),"ambuja,ambuja cement,ambooja",bag,370,300
+P003,ACC Cement (50kg),"acc,acc cement",bag,365,250
+P004,Lime / Chuna,"chuna,lime,choona,chuni",bag,90,400
+P005,River Sand,"river sand,sand,baalu,balu,ret",ton,1200,150
+P006,M-Sand (Manufactured),"msand,m-sand,m sand,manufactured sand",ton,1100,200
+P007,20mm Blue Metal,"20mm,20mm blue metal,gitti 20mm",ton,1400,120
+P008,40mm Blue Metal,"40mm,40mm blue metal,gitti 40mm",ton,1350,100
+P009,6mm Chips,"6mm,6mm chips,chips,chipp",ton,1300,80
+P010,TMT Steel Bar 8mm,"8mm,tmt 8mm,steel 8mm,sariya 8mm",kg,65,5000
+P011,TMT Steel Bar 10mm,"10mm,tmt 10mm,steel 10mm,sariya 10mm",kg,67,4000
+P012,TMT Steel Bar 12mm,"12mm,tmt 12mm,steel 12mm,sariya 12mm",kg,68,3500
+P013,Red Brick (Standard),"red brick,brick,eent,int,lakhi",piece,8,50000
+P014,Fly Ash Brick,"fly ash brick,flyash brick,ash brick",piece,6,40000
+P015,AAC Block (600x200x150),"aac,aac block,block",piece,55,2000
+P016,River Gravel / Kankar,"kankar,gravel,bajri,bajari",ton,950,200
+P017,Coarse Sand,"coarse sand,mota balu,mota ret",ton,1050,180
+P018,White Cement,"white cement,safed seemant,wc",bag,450,80
+P019,Putty / Wall Putty,"putty,wall putty,waal putty,puti",bag,320,150
+P020,POP / Plaster of Paris,"pop,plaster of paris,plaster,plastar",bag,280,120
+P021,River Clay,"clay,river clay,mitti,chikni mitti",ton,700,60
+P022,Paver Block (60mm),"paver,paver block,60mm paver",sqft,45,3000
+P023,Hollow Block (8in),"hollow block,khokha block,8in block",piece,40,1500
+P024,Ceramic Floor Tile,"tile,tiles,ceramic tile,farsh tile",sqft,55,5000
+P025,Roof Sheet (GI),"roof sheet,gi sheet,chhat,tin sheet",sqft,85,800
+P026,PVC Water Tank 500L,"500l,500 litre,pvc tank 500,tank 500",piece,2800,50
+P027,PVC Water Tank 1000L,"1000l,1000 litre,pvc tank 1000,tank 1000",piece,4800,30
+P028,GI Pipe 1 inch,"1 inch,gi pipe 1 inch,pipe 1 inch",meter,180,300
+P029,GI Pipe 2 inch,"2 inch,gi pipe 2 inch,pipe 2 inch",meter,320,200
+P030,Bitumen / Tar,"bitumen,tar,taar,road tar",kg,65,2000

@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.db
+*.db-wal
+*.db-shm
+models/*.joblib
+models/*.pkl
+models/test_split.csv
+.DS_Store
+Thumbs.db
